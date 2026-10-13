@@ -10,7 +10,7 @@ public class PrimeNumberFrom1ToN {
 
 		int num = input.nextInt();
 
-		for (int i = 1; i <= num; i++) {
+		for (int i = 2; i <= num; i++) {
 			boolean isPrime = true;
 			for (int j = 2; j <= i / 2; j++) {
 				if (i % j == 0) {
