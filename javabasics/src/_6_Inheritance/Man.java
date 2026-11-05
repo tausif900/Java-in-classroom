@@ -3,6 +3,11 @@ package _6_Inheritance;
 public class Man extends Emp {
 	private Integer teamSize;
 
+	@Override
+	public void work() {
+		  System.out.println("Manager managing the team");
+	}
+
 	public void manageTeam() {
 		System.out.println("Manager managing team");
 	}
@@ -29,7 +34,5 @@ public class Man extends Emp {
 		super(employeeId, employeeName, salary, department);
 		this.teamSize = teamSize;
 	}
-	
-	
-	
+
 }

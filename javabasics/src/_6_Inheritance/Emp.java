@@ -6,6 +6,24 @@ public class Emp {
 	private Integer salary;
 	private String department;
 
+//Method Overriding
+	public void work() {
+		System.out.println("Employing is working");
+	}
+
+//	Method Overloading
+	public Integer calculateSalary() {
+		return salary;
+	}
+
+	public Integer calculateSalary(int bonus) {
+		return this.salary + bonus;
+	}
+
+	public Integer calculateSalary(int bonus, int incentives) {
+		return this.salary + bonus + incentives;
+	}
+
 	public void displayManagerDetails() {
 		System.out.println("Employee ID  " + this.employeeId);
 		System.out.println("Employee Name  " + this.employeeName);
