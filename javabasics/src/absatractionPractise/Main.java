@@ -8,6 +8,7 @@ public class Main {
 
 		payment.showTransactionDetails(20);
 
+//		Anonymous Inner Class we can instantiate obj od absatract class
 		Payment p = new Payment() {
 
 			@Override
